@@ -1,0 +1,78 @@
+export const PLATE_COLORS = [
+  { bg: "#FFFFFF", header: "#FFE600", tag: "#FFF3A1", accent: "#18181B", hair: "#18181B", skin: "#F3C6A5", shirt: "#FF5E5B", style: "spiky" },
+  { bg: "#FFFFFF", header: "#4EED89", tag: "#C7F9D7", accent: "#18181B", hair: "#27272A", skin: "#E9B592", shirt: "#38BDF8", style: "bob" },
+  { bg: "#FFFFFF", header: "#38BDF8", tag: "#BAE6FD", accent: "#18181B", hair: "#3F2E26", skin: "#F6D0B1", shirt: "#FFE600", style: "cap" },
+  { bg: "#FFFFFF", header: "#C4B5FD", tag: "#EDE9FE", accent: "#18181B", hair: "#1E1B4B", skin: "#DFAA88", shirt: "#A855F7", style: "parted" },
+  { bg: "#FFFFFF", header: "#FF9EBB", tag: "#FCE7F3", accent: "#18181B", hair: "#4A1D2E", skin: "#F4C9AA", shirt: "#4EED89", style: "bun" },
+  { bg: "#FFFFFF", header: "#FDBA74", tag: "#FFEDD5", accent: "#18181B", hair: "#1F2937", skin: "#ECC0A0", shirt: "#FF5E5B", style: "curly" },
+];
+
+export const PRESET_BILLS = {
+  kopi: {
+    id: "kopi",
+    label: "Kopi Sore",
+    title: "Nongkrong Kopi Sore",
+    paymentNote: "BCA 8420-1192-03 a.n. Raka",
+    taxRate: 10,
+    serviceRate: 5,
+    discount: 0,
+    friends: [
+      { id: "raka", name: "Raka", colorIdx: 0 },
+      { id: "sasa", name: "Sasa", colorIdx: 1 },
+      { id: "dimas", name: "Dimas", colorIdx: 2 },
+      { id: "nia", name: "Nia", colorIdx: 3 },
+    ],
+    items: [
+      { id: "k1", name: "Kopi Susu Gula Aren", price: 28000, qty: 2, sticker: "coffee", sharedBy: ["raka", "dimas"] },
+      { id: "k2", name: "Matcha Oat Latte", price: 36000, qty: 1, sticker: "matcha", sharedBy: ["sasa"] },
+      { id: "k3", name: "Butter Croissant", price: 35000, qty: 1, sticker: "croissant", sharedBy: ["sasa", "nia"] },
+      { id: "k4", name: "Truffle Fries", price: 42000, qty: 1, sticker: "fries", sharedBy: ["raka", "sasa", "dimas", "nia"] },
+      { id: "k5", name: "Iced Americano", price: 24000, qty: 1, sticker: "coffee", sharedBy: ["nia"] },
+    ],
+    paid: { raka: true },
+  },
+  ayce: {
+    id: "ayce",
+    label: "AYCE Grill",
+    title: "AYCE Grill Kemang",
+    paymentNote: "Mandiri 1240-0088-712 a.n. Bima",
+    taxRate: 10,
+    serviceRate: 7,
+    discount: 50000,
+    friends: [
+      { id: "bima", name: "Bima", colorIdx: 0 },
+      { id: "tari", name: "Tari", colorIdx: 4 },
+      { id: "kevin", name: "Kevin", colorIdx: 2 },
+      { id: "lulu", name: "Lulu", colorIdx: 1 },
+    ],
+    items: [
+      { id: "a1", name: "Wagyu Grill Set", price: 189000, qty: 4, sticker: "grill", sharedBy: ["bima", "tari", "kevin", "lulu"] },
+      { id: "a2", name: "Extra Saikoro", price: 68000, qty: 1, sticker: "grill", sharedBy: ["bima", "kevin"] },
+      { id: "a3", name: "Ocha Pitchers", price: 32000, qty: 2, sticker: "matcha", sharedBy: ["tari", "lulu"] },
+      { id: "a4", name: "Mochi Ice Cream", price: 26000, qty: 2, sticker: "dessert", sharedBy: ["tari", "lulu"] },
+    ],
+    paid: { bima: true },
+  },
+  trip: {
+    id: "trip",
+    label: "Roadtrip",
+    title: "Roadtrip Bandung 2D1N",
+    paymentNote: "Blu BCA 0041-9981-20 a.n. Bagas",
+    taxRate: 0,
+    serviceRate: 0,
+    discount: 0,
+    friends: [
+      { id: "bagas", name: "Bagas", colorIdx: 2 },
+      { id: "dinda", name: "Dinda", colorIdx: 4 },
+      { id: "fajar", name: "Fajar", colorIdx: 0 },
+      { id: "citra", name: "Citra", colorIdx: 1 },
+    ],
+    items: [
+      { id: "t1", name: "Villa Lembang", price: 960000, qty: 1, sticker: "villa", sharedBy: ["bagas", "dinda", "fajar", "citra"] },
+      { id: "t2", name: "Tol & Pertamax", price: 482000, qty: 1, sticker: "car", sharedBy: ["bagas", "dinda", "fajar", "citra"] },
+      { id: "t3", name: "Sate Maranggi", price: 148000, qty: 1, sticker: "grill", sharedBy: ["dinda", "fajar", "citra"] },
+      { id: "t4", name: "Oleh-oleh Brownies", price: 135000, qty: 1, sticker: "dessert", sharedBy: ["dinda", "citra"] },
+    ],
+    paid: {},
+  },
+};
